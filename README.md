@@ -17,8 +17,8 @@ This repository contains the appendices and algorithm description referenced in 
 ## Data sources
 
 The jailbreak prompts were selected from the public dataset at
-https://github.com/verazuo/jailbreak_llms. This repository does not
-redistribute that dataset.
+https://github.com/verazuo/jailbreak_llms/tree/0e447063d161851567390375eb0271b7edcc98c2/data
+This repository does not redistribute that dataset.
 
 ## Intended use
 
