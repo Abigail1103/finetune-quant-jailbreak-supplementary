@@ -1,4 +1,4 @@
-# quantized-jailbreak-defense-data
+# finetune-quant-jailbreak-supplementary
 
 Supplementary materials for the paper:
 
